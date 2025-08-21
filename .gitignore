@@ -1,0 +1,24 @@
+# Python cache / compiled files
+_pycache_/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+ENV/
+env/
+.venv/
+
+# IDE/editor specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS specific files
+.DS_Store
+Thumbs.db
